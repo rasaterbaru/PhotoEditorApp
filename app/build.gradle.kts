@@ -64,7 +64,7 @@ dependencies {
     implementation("androidx.compose.material3:material3")
 
     // Memuat gambar
-    implementation("io.coil-kt:coil-compose:2.6.1")
+    implementation("io.coil-kt:coil-compose:2.7.0")
 
     debugImplementation("androidx.compose.ui:ui-tooling")
 }
